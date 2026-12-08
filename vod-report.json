@@ -1,0 +1,43 @@
+{
+  "before": 30,
+  "after": 28,
+  "failed": [
+    "bdzy",
+    "myzy"
+  ],
+  "replacements": [],
+  "top_sites": [
+    {
+      "name": "索尼",
+      "latency": 0.04
+    },
+    {
+      "name": "最大",
+      "latency": 0.068
+    },
+    {
+      "name": "光速",
+      "latency": 0.115
+    },
+    {
+      "name": "极速",
+      "latency": 0.116
+    },
+    {
+      "name": "红牛",
+      "latency": 0.162
+    },
+    {
+      "name": "无尽",
+      "latency": 0.173
+    },
+    {
+      "name": "天涯",
+      "latency": 0.203
+    },
+    {
+      "name": "新浪",
+      "latency": 0.217
+    }
+  ]
+}
