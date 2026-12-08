@@ -1,0 +1,43 @@
+name: Daily Live Source Check
+
+on:
+  schedule:
+    # UTC 01:00 = 北京时间 09:00
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run health check
+        run: python3 check_live.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "No changes to commit"
+          else
+            git add -A
+            git commit -m "auto: daily live source health check $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Purge jsDelivr cache
+        if: always()
+        run: |
+          curl -sL "https://purge.jsdelivr.net/gh/jman880416/tv-live-source@main/live.m3u" || true
+          curl -sL "https://purge.jsdelivr.net/gh/jman880416/tv-live-source@main/live.txt" || true
