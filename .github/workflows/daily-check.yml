@@ -21,8 +21,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run health check
+      - name: Run live source health check
         run: python3 check_live.py
+
+      - name: Run vod sites health check
+        run: python3 check_vod.py
 
       - name: Commit changes
         run: |
@@ -41,3 +44,4 @@ jobs:
         run: |
           curl -sL "https://purge.jsdelivr.net/gh/jman880416/tv-live-source@main/live.m3u" || true
           curl -sL "https://purge.jsdelivr.net/gh/jman880416/tv-live-source@main/live.txt" || true
+          curl -sL "https://purge.jsdelivr.net/gh/jman880416/tv-live-source@main/vod-sites.json" || true
