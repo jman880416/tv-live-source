@@ -24,7 +24,9 @@ from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
 
-ROOT = Path(__file__).resolve().parent.parent
+_HERE = Path(__file__).resolve().parent
+# 本地位于 bin/ 子目录，云端位于仓库根目录，两种都兼容
+ROOT = _HERE.parent if (_HERE / "bin" / "check_live.py").exists() else _HERE
 M3U = ROOT / "live.m3u"
 TXT = ROOT / "live.txt"
 REPORT = ROOT / "check-report.json"
