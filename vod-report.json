@@ -1,48 +1,40 @@
 {
   "before": 28,
   "after": 28,
-  "failed": [
-    "liangzi"
-  ],
-  "replacements": [
-    {
-      "id": "myzy",
-      "name": "猫眼",
-      "url": "https://api.maoyanapi.top/api.php/provide/vod/"
-    }
-  ],
+  "failed": [],
+  "replacements": [],
   "top_sites": [
     {
-      "name": "最大",
-      "latency": 0.105
+      "name": "电影天堂",
+      "latency": 0.071
     },
     {
       "name": "索尼",
-      "latency": 0.106
+      "latency": 0.111
     },
     {
-      "name": "极速",
-      "latency": 0.116
+      "name": "最大",
+      "latency": 0.134
     },
     {
-      "name": "无尽",
-      "latency": 0.128
+      "name": "iKun",
+      "latency": 0.183
     },
     {
       "name": "光速",
-      "latency": 0.145
+      "latency": 0.186
     },
     {
-      "name": "红牛",
-      "latency": 0.167
+      "name": "360",
+      "latency": 0.209
     },
     {
-      "name": "新浪",
-      "latency": 0.181
+      "name": "极速",
+      "latency": 0.248
     },
     {
-      "name": "CK",
-      "latency": 0.214
+      "name": "金鹰点播",
+      "latency": 0.274
     }
   ]
 }
