@@ -5,36 +5,36 @@
   "replacements": [],
   "top_sites": [
     {
-      "name": "电影天堂",
-      "latency": 0.071
+      "name": "最大",
+      "latency": 0.061
     },
     {
       "name": "索尼",
-      "latency": 0.111
+      "latency": 0.076
     },
     {
-      "name": "最大",
-      "latency": 0.134
+      "name": "光速",
+      "latency": 0.118
+    },
+    {
+      "name": "红牛",
+      "latency": 0.121
+    },
+    {
+      "name": "极速",
+      "latency": 0.126
+    },
+    {
+      "name": "无尽",
+      "latency": 0.14
     },
     {
       "name": "iKun",
       "latency": 0.183
     },
     {
-      "name": "光速",
-      "latency": 0.186
-    },
-    {
-      "name": "360",
-      "latency": 0.209
-    },
-    {
-      "name": "极速",
-      "latency": 0.248
-    },
-    {
-      "name": "金鹰点播",
-      "latency": 0.274
+      "name": "CK",
+      "latency": 0.199
     }
   ]
 }
