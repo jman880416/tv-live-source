@@ -1,40 +1,48 @@
 {
   "before": 28,
   "after": 28,
-  "failed": [],
-  "replacements": [],
+  "failed": [
+    "jinyingzy"
+  ],
+  "replacements": [
+    {
+      "id": "liangzi",
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/"
+    }
+  ],
   "top_sites": [
     {
       "name": "索尼",
-      "latency": 0.104
-    },
-    {
-      "name": "光速",
-      "latency": 0.105
-    },
-    {
-      "name": "红牛",
-      "latency": 0.123
-    },
-    {
-      "name": "金鹰点播",
-      "latency": 0.146
+      "latency": 0.118
     },
     {
       "name": "极速",
-      "latency": 0.153
+      "latency": 0.147
     },
     {
-      "name": "iKun",
+      "name": "光速",
       "latency": 0.162
     },
     {
-      "name": "天涯",
-      "latency": 0.17
+      "name": "CK",
+      "latency": 0.162
     },
     {
       "name": "无尽",
-      "latency": 0.174
+      "latency": 0.167
+    },
+    {
+      "name": "鸭鸭",
+      "latency": 0.214
+    },
+    {
+      "name": "iKun",
+      "latency": 0.217
+    },
+    {
+      "name": "新浪",
+      "latency": 0.222
     }
   ]
 }
