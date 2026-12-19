@@ -1,40 +1,49 @@
 {
   "before": 28,
-  "after": 28,
-  "failed": [],
-  "replacements": [],
+  "after": 27,
+  "failed": [
+    "zuid",
+    "myzy"
+  ],
+  "replacements": [
+    {
+      "id": "jinyingzy",
+      "name": "金鹰点播",
+      "url": "https://jinyingzy.com/api.php/provide/vod/"
+    }
+  ],
   "top_sites": [
     {
-      "name": "最大",
-      "latency": 0.105
-    },
-    {
       "name": "索尼",
-      "latency": 0.117
-    },
-    {
-      "name": "光速",
-      "latency": 0.15
-    },
-    {
-      "name": "红牛",
-      "latency": 0.173
-    },
-    {
-      "name": "无尽",
-      "latency": 0.184
+      "latency": 0.088
     },
     {
       "name": "极速",
-      "latency": 0.197
+      "latency": 0.114
     },
     {
-      "name": "牛牛",
-      "latency": 0.208
+      "name": "红牛",
+      "latency": 0.145
     },
     {
-      "name": "CK",
+      "name": "光速",
+      "latency": 0.19
+    },
+    {
+      "name": "iKun",
+      "latency": 0.19
+    },
+    {
+      "name": "无尽",
       "latency": 0.21
+    },
+    {
+      "name": "新浪",
+      "latency": 0.218
+    },
+    {
+      "name": "天涯",
+      "latency": 0.219
     }
   ]
 }
