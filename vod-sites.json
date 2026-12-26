@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "note": "按测活速度排序，每天自动更新",
   "lines": [
     {
-      "id": "suoni",
-      "name": "索尼",
+      "id": "jisu",
+      "name": "极速",
       "baseUrls": [
-        "https://suoniapi.com/api.php/provide/vod/"
+        "https://jszyapi.com/api.php/provide/vod/"
       ]
     },
     {
@@ -14,6 +14,13 @@
       "name": "红牛",
       "baseUrls": [
         "https://www.hongniuzy2.com/api.php/provide/vod/"
+      ]
+    },
+    {
+      "id": "xinlangaa",
+      "name": "新浪",
+      "baseUrls": [
+        "https://api.xinlangapi.com/xinlangapi.php/provide/vod/"
       ]
     },
     {
@@ -31,17 +38,10 @@
       ]
     },
     {
-      "id": "jisu",
-      "name": "极速",
+      "id": "tyyszy",
+      "name": "天涯",
       "baseUrls": [
-        "https://jszyapi.com/api.php/provide/vod/"
-      ]
-    },
-    {
-      "id": "dyttzy",
-      "name": "电影天堂",
-      "baseUrls": [
-        "http://caiji.dyttzyapi.com/api.php/provide/vod/"
+        "https://tyyszy.com/api.php/provide/vod/"
       ]
     },
     {
@@ -59,31 +59,10 @@
       ]
     },
     {
-      "id": "mdzy",
-      "name": "魔都",
-      "baseUrls": [
-        "https://www.mdzyapi.com/api.php/provide/vod/"
-      ]
-    },
-    {
-      "id": "jinyingzy",
-      "name": "金鹰点播",
-      "baseUrls": [
-        "https://jinyingzy.com/api.php/provide/vod/"
-      ]
-    },
-    {
       "id": "ikun",
       "name": "iKun",
       "baseUrls": [
         "https://ikunzyapi.com/api.php/provide/vod/"
-      ]
-    },
-    {
-      "id": "tyyszy",
-      "name": "天涯",
-      "baseUrls": [
-        "https://tyyszy.com/api.php/provide/vod/"
       ]
     },
     {
@@ -94,13 +73,6 @@
       ]
     },
     {
-      "id": "niuniu",
-      "name": "牛牛",
-      "baseUrls": [
-        "https://api.niuniuzy.me/api.php/provide/vod/"
-      ]
-    },
-    {
       "id": "ckzy",
       "name": "CK",
       "baseUrls": [
@@ -108,17 +80,17 @@
       ]
     },
     {
-      "id": "xinlangaa",
-      "name": "新浪",
+      "id": "mdzy",
+      "name": "魔都",
       "baseUrls": [
-        "https://api.xinlangapi.com/xinlangapi.php/provide/vod/"
+        "https://www.mdzyapi.com/api.php/provide/vod/"
       ]
     },
     {
-      "id": "ukuapi",
-      "name": "U酷",
+      "id": "niuniu",
+      "name": "牛牛",
       "baseUrls": [
-        "https://api.ukuapi.com/api.php/provide/vod/"
+        "https://api.niuniuzy.me/api.php/provide/vod/"
       ]
     },
     {
@@ -129,24 +101,17 @@
       ]
     },
     {
-      "id": "yzzy",
-      "name": "优质",
+      "id": "suoni",
+      "name": "索尼",
       "baseUrls": [
-        "https://api.yzzy-api.com/inc/apijson.php/"
+        "https://suoniapi.com/api.php/provide/vod/"
       ]
     },
     {
-      "id": "1080zyk",
-      "name": "1080",
+      "id": "dyttzy",
+      "name": "电影天堂",
       "baseUrls": [
-        "https://api.1080zyku.com/inc/apijson.php/"
-      ]
-    },
-    {
-      "id": "bfzy",
-      "name": "暴风",
-      "baseUrls": [
-        "https://bfzyapi.com/api.php/provide/vod/"
+        "http://caiji.dyttzyapi.com/api.php/provide/vod/"
       ]
     },
     {
@@ -157,24 +122,45 @@
       ]
     },
     {
+      "id": "ukuapi",
+      "name": "U酷",
+      "baseUrls": [
+        "https://api.ukuapi.com/api.php/provide/vod/"
+      ]
+    },
+    {
+      "id": "jinyingzy",
+      "name": "金鹰点播",
+      "baseUrls": [
+        "https://jinyingzy.com/api.php/provide/vod/"
+      ]
+    },
+    {
+      "id": "yzzy",
+      "name": "优质",
+      "baseUrls": [
+        "https://api.yzzy-api.com/inc/apijson.php/"
+      ]
+    },
+    {
+      "id": "bfzy",
+      "name": "暴风",
+      "baseUrls": [
+        "https://bfzyapi.com/api.php/provide/vod/"
+      ]
+    },
+    {
+      "id": "1080zyk",
+      "name": "1080",
+      "baseUrls": [
+        "https://api.1080zyku.com/inc/apijson.php/"
+      ]
+    },
+    {
       "id": "subocaiji",
       "name": "速博",
       "baseUrls": [
         "https://subocaiji.com/api.php/provide/vod/"
-      ]
-    },
-    {
-      "id": "aqyzy",
-      "name": "爱奇艺",
-      "baseUrls": [
-        "https://iqiyizyapi.com/api.php/provide/vod/"
-      ]
-    },
-    {
-      "id": "liangzi",
-      "name": "量子",
-      "baseUrls": [
-        "https://cj.lziapi.com/api.php/provide/vod/"
       ]
     },
     {
@@ -192,10 +178,24 @@
       ]
     },
     {
+      "id": "liangzi",
+      "name": "量子",
+      "baseUrls": [
+        "https://cj.lziapi.com/api.php/provide/vod/"
+      ]
+    },
+    {
       "id": "ruyi",
       "name": "如意",
       "baseUrls": [
         "https://cj.rycjapi.com/api.php/provide/vod/"
+      ]
+    },
+    {
+      "id": "aqyzy",
+      "name": "爱奇艺",
+      "baseUrls": [
+        "https://iqiyizyapi.com/api.php/provide/vod/"
       ]
     }
   ]

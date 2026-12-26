@@ -5,36 +5,36 @@
   "replacements": [],
   "top_sites": [
     {
-      "name": "索尼",
-      "latency": 0.067
+      "name": "极速",
+      "latency": 0.136
     },
     {
       "name": "红牛",
-      "latency": 0.076
+      "latency": 0.154
+    },
+    {
+      "name": "新浪",
+      "latency": 0.156
     },
     {
       "name": "光速",
-      "latency": 0.105
+      "latency": 0.183
     },
     {
       "name": "无尽",
-      "latency": 0.106
+      "latency": 0.197
     },
     {
-      "name": "极速",
-      "latency": 0.114
-    },
-    {
-      "name": "电影天堂",
-      "latency": 0.153
+      "name": "天涯",
+      "latency": 0.237
     },
     {
       "name": "最大",
-      "latency": 0.176
+      "latency": 0.245
     },
     {
       "name": "360",
-      "latency": 0.184
+      "latency": 0.256
     }
   ]
 }
