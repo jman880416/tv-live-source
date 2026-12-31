@@ -1,34 +1,27 @@
 {
   "total_channels": 92,
-  "total_lines_before": 130,
-  "lines_after": 129,
-  "replaced": [
-    {
-      "channel": "山东卫视",
-      "old": "http://120.224.84.170:8085/hls/8/index.m3u8",
-      "reason": "失效",
-      "new": "http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=1&authid=0"
-    }
-  ],
+  "total_lines_before": 129,
+  "lines_after": 132,
+  "replaced": [],
   "slow": [],
   "removed": [
     {
       "channel": "广州影视",
       "url": "https://aplay.gztv.com/sec/yingshi.m3u8",
       "reason": "失效",
-      "latency": 0.015
+      "latency": 0.031
     },
     {
       "channel": "广州法治",
       "url": "https://aplay.gztv.com/sec/fazhi.m3u8",
       "reason": "失效",
-      "latency": 0.031
+      "latency": 0.063
     },
     {
       "channel": "南国都市",
       "url": "http://120.221.226.226/aplay.gztv.com/sec/shenghuos.m3u8",
       "reason": "失效",
-      "latency": 10.002
+      "latency": 10.003
     },
     {
       "channel": "安多卫视",
@@ -44,373 +37,373 @@
     "安多卫视"
   ],
   "probe_detail": {
-    "https://tencentplaygzrb01.gztv.com/live/zonghes.m3u8": {
+    "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8": {
       "valid": true,
-      "latency": 1.568
+      "latency": 2.108
     },
     "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3": {
       "valid": true,
-      "latency": 1.16
+      "latency": 1.571
     },
     "https://aplay.gztv.com/sec/yingshi.m3u8": {
       "valid": false,
-      "latency": 0.015
+      "latency": 0.031
     },
     "https://aplay.gztv.com/sec/fazhi.m3u8": {
       "valid": false,
-      "latency": 0.031
+      "latency": 0.063
     },
     "http://8.138.7.223/tv/gzjs.m3u8": {
       "valid": true,
-      "latency": 0.45
+      "latency": 0.364
     },
     "http://120.221.226.226/aplay.gztv.com/sec/shenghuos.m3u8": {
       "valid": false,
-      "latency": 10.002
+      "latency": 10.003
     },
     "http://173.208.234.146/live/gdzj.m3u8": {
       "valid": true,
-      "latency": 0.059
+      "latency": 0.123
     },
     "http://120.198.95.220:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&down=1": {
       "valid": true,
-      "latency": 0.461
+      "latency": 0.441
     },
     "http://183.11.239.36:808/hls/18/index.m3u8": {
       "valid": true,
-      "latency": 1.452
+      "latency": 0.355
     },
     "http://192.151.150.154/live/cctv4k.m3u8": {
       "valid": true,
-      "latency": 0.061
+      "latency": 0.13
     },
     "http://107.150.60.122/live/cctv8hd.m3u8": {
       "valid": true,
-      "latency": 0.063
+      "latency": 0.744
     },
     "http://39.165.39.49:19901/tsfile/live/1001_1.m3u8": {
       "valid": true,
-      "latency": 0.391
+      "latency": 0.367
     },
     "http://107.150.60.122/live/cctv10hd.m3u8": {
       "valid": true,
-      "latency": 0.775
+      "latency": 0.122
     },
     "http://192.151.150.154/live/cctv10hd.m3u8": {
       "valid": true,
-      "latency": 0.061
+      "latency": 0.121
     },
     "http://107.150.60.122/live/cctv11hd.m3u8": {
       "valid": true,
-      "latency": 0.771
+      "latency": 0.636
     },
     "http://39.165.39.49:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.407
+      "latency": 0.367
     },
     "http://192.151.150.154/live/cctv12hd.m3u8": {
       "valid": true,
-      "latency": 0.061
+      "latency": 0.505
     },
     "http://107.150.60.122/live/cctv13hd.m3u8": {
       "valid": true,
-      "latency": 0.068
+      "latency": 0.722
     },
     "http://120.76.248.139/live/bfgd/4200000067.m3u8": {
       "valid": true,
-      "latency": 0.442
+      "latency": 0.365
     },
     "http://39.165.39.49:85/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.382
+      "latency": 1.411
     },
     "http://39.165.39.49:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.389
+      "latency": 0.558
     },
-    "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009": {
+    "http://107.150.60.122/live/cctv16hd.m3u8": {
       "valid": true,
-      "latency": 0.115
+      "latency": 0.715
     },
     "http://39.165.39.49:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.405
+      "latency": 0.365
     },
     "http://107.150.60.122/live/cctv17hd.m3u8": {
       "valid": true,
-      "latency": 0.764
+      "latency": 0.118
     },
     "http://39.165.39.49:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.383
+      "latency": 0.379
     },
     "http://39.165.39.49:19901/tsfile/live/1003_1.m3u8": {
       "valid": true,
-      "latency": 0.425
+      "latency": 0.382
     },
-    "http://221.14.142.118:9003/hls/4/index.m3u8": {
+    "http://120.198.95.220:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&down=1": {
       "valid": true,
-      "latency": 0.486
+      "latency": 0.442
     },
     "http://173.208.212.130:8181/720p/cctv4.m3u8": {
       "valid": true,
-      "latency": 0.067
+      "latency": 0.122
     },
     "http://39.165.39.49:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.433
+      "latency": 0.38
     },
-    "http://120.76.248.139/live/bfgd/4200000246.m3u8": {
+    "http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8": {
       "valid": true,
-      "latency": 0.444
+      "latency": 0.344
     },
     "http://192.151.150.154/live/cctv6hd.m3u8": {
       "valid": true,
-      "latency": 0.061
+      "latency": 0.123
     },
     "http://39.165.39.49:19901/tsfile/live/1007_1.m3u8": {
       "valid": true,
-      "latency": 0.416
+      "latency": 1.39
     },
     "http://39.165.39.49:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.382
+      "latency": 0.374
     },
     "http://192.151.150.154/live/cctv8k.m3u8": {
       "valid": true,
-      "latency": 0.066
+      "latency": 0.122
     },
     "https://xykt-fix.github.io/Y77.m3u8": {
       "valid": true,
-      "latency": 0.124
+      "latency": 0.096
     },
     "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.594
+      "latency": 0.492
     },
     "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.595
+      "latency": 0.553
     },
     "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.616
+      "latency": 0.133
     },
     "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.586
+      "latency": 0.511
     },
     "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.618
+      "latency": 0.541
     },
     "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.115
+      "latency": 0.552
     },
     "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.593
+      "latency": 0.131
     },
     "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.114
+      "latency": 0.131
     },
     "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.632
+      "latency": 0.531
     },
     "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.116
+      "latency": 0.531
     },
     "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.603
+      "latency": 0.532
     },
     "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.118
+      "latency": 0.565
     },
     "http://173.208.212.130:8181/720p/wsjk.m3u8": {
       "valid": true,
-      "latency": 0.062
+      "latency": 0.199
     },
     "http://173.208.212.130:8181/720p/ysjp.m3u8": {
       "valid": true,
-      "latency": 0.073
+      "latency": 0.122
     },
     "http://38.75.136.137:98/gslb/dsdqpub/dszn.m3u8?auth=testpub": {
       "valid": true,
-      "latency": 0.593
+      "latency": 0.535
     },
     "http://173.208.212.130:8181/720p/fyzq.m3u8": {
       "valid": true,
-      "latency": 0.066
+      "latency": 0.12
     },
     "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8": {
       "valid": true,
-      "latency": 0.488
+      "latency": 0.195
     },
     "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8": {
       "valid": true,
-      "latency": 0.22
+      "latency": 0.24
     },
     "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8": {
       "valid": true,
-      "latency": 0.238
+      "latency": 0.237
     },
     "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8": {
       "valid": true,
-      "latency": 0.476
+      "latency": 0.896
     },
     "http://107.150.60.122/live/ssws.m3u8": {
       "valid": true,
-      "latency": 0.066
+      "latency": 0.657
     },
     "http://39.165.39.49:19901/tsfile/live/1149_1.m3u8": {
       "valid": true,
-      "latency": 0.392
+      "latency": 0.372
     },
-    "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009": {
+    "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8": {
       "valid": true,
-      "latency": 0.592
+      "latency": 0.378
     },
     "http://192.151.150.154/live/ynwshd.m3u8": {
       "valid": true,
-      "latency": 0.061
+      "latency": 0.122
     },
     "http://183.11.239.36:808/hls/7/index.m3u8": {
       "valid": true,
-      "latency": 1.145
+      "latency": 0.357
     },
     "http://120.76.248.139/live/bfgd/4200000110.m3u8": {
       "valid": true,
-      "latency": 0.447
+      "latency": 0.358
     },
-    "http://222.90.21.30:9901/hls/66/index.m3u8": {
+    "http://120.76.248.139/live/bfgd/4200000122.m3u8": {
       "valid": true,
-      "latency": 0.532
+      "latency": 0.359
     },
     "http://39.165.39.49:85/tsfile/live/1130_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.395
+      "latency": 0.354
     },
     "http://192.151.150.154/live/xmws.m3u8": {
       "valid": true,
-      "latency": 0.065
+      "latency": 0.118
     },
     "http://gaoyitv.6600.org:9901/tsfile/live/faacts/0116_1.m3u8": {
       "valid": true,
-      "latency": 1.216
+      "latency": 1.012
     },
     "https://iptv.catvod.com/live.php?id=%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86": {
       "valid": true,
-      "latency": 0.267
+      "latency": 0.314
     },
     "http://198.204.228.26/live/nfws.m3u8": {
       "valid": true,
-      "latency": 0.759
+      "latency": 0.654
     },
     "http://120.76.248.139/live/bfgd/4200000118.m3u8": {
       "valid": true,
-      "latency": 0.442
+      "latency": 0.365
     },
     "https://liveout.xntv.tv/a65jur/96iln2.m3u8": {
       "valid": false,
       "latency": 0.128
     },
-    "http://107.150.60.122/live/ahwshd.m3u8": {
+    "http://39.165.39.49:19901/tsfile/live/1134_1.m3u8": {
       "valid": true,
-      "latency": 0.758
+      "latency": 0.378
     },
-    "http://120.224.84.170:8085/hls/8/index.m3u8": {
-      "valid": false,
-      "latency": 10.003
+    "http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=1&authid=0": {
+      "valid": true,
+      "latency": 0.364
     },
     "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8": {
       "valid": true,
-      "latency": 1.095
+      "latency": 0.384
     },
     "http://gaoyitv.6600.org:9901/tsfile/live/faacts/0125_1.m3u8": {
       "valid": true,
-      "latency": 0.941
+      "latency": 0.893
     },
     "http://120.198.95.220:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&down=1": {
       "valid": true,
-      "latency": 0.465
+      "latency": 0.436
     },
     "http://120.76.248.139/live/bfgd/4200000117.m3u8": {
       "valid": true,
-      "latency": 0.451
+      "latency": 0.49
     },
     "http://107.150.60.122/live/xjws.m3u8": {
       "valid": true,
-      "latency": 0.757
+      "latency": 0.705
     },
     "http://120.198.95.220:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&down=1": {
       "valid": true,
-      "latency": 0.453
+      "latency": 0.456
     },
     "http://198.204.228.26/live/jxwshd.m3u8": {
       "valid": true,
-      "latency": 0.787
+      "latency": 0.699
     },
     "http://120.76.248.139/live/bfgd/4200000108.m3u8": {
       "valid": true,
-      "latency": 0.443
+      "latency": 0.359
     },
     "http://39.165.39.49:85/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.386
+      "latency": 0.379
     },
     "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8": {
       "valid": true,
-      "latency": 0.665
+      "latency": 0.824
     },
     "http://120.76.248.139/live/bfgd/4200000473.m3u8": {
       "valid": true,
-      "latency": 0.446
+      "latency": 0.351
     },
     "http://8.138.7.223/tv/hxws.m3u8": {
       "valid": true,
-      "latency": 0.439
+      "latency": 0.358
     },
     "http://39.165.39.49:85/tsfile/live/1141_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.385
+      "latency": 0.489
     },
     "http://39.165.39.49:85/tsfile/live/1143_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.389
+      "latency": 0.967
     },
     "http://38.75.136.137:98/gslb/dsdqbv/hnwshd.m3u8?auth=test20251009": {
       "valid": true,
-      "latency": 0.115
+      "latency": 0.134
     },
     "http://39.165.150.207:19901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.535
+      "latency": 0.608
     },
     "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8": {
       "valid": true,
-      "latency": 0.711
+      "latency": 1.254
     },
     "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8": {
       "valid": true,
-      "latency": 1.446
+      "latency": 2.79
     },
     "http://204.12.221.218:8181/3m1080p/gzws.m3u8": {
       "valid": true,
-      "latency": 0.55
+      "latency": 0.206
     },
     "http://39.165.150.207:19901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0": {
       "valid": true,
-      "latency": 0.604
+      "latency": 0.607
     },
     "http://120.198.95.220:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&down=1": {
       "valid": true,
-      "latency": 0.48
+      "latency": 0.427
     }
   }
 }
