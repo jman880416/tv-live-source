@@ -6,35 +6,35 @@
   "top_sites": [
     {
       "name": "索尼",
-      "latency": 0.127
-    },
-    {
-      "name": "极速",
-      "latency": 0.173
-    },
-    {
-      "name": "新浪",
-      "latency": 0.205
+      "latency": 0.095
     },
     {
       "name": "光速",
-      "latency": 0.205
-    },
-    {
-      "name": "无尽",
-      "latency": 0.223
-    },
-    {
-      "name": "CK",
-      "latency": 0.234
-    },
-    {
-      "name": "iKun",
-      "latency": 0.238
+      "latency": 0.097
     },
     {
       "name": "红牛",
-      "latency": 0.242
+      "latency": 0.12
+    },
+    {
+      "name": "无尽",
+      "latency": 0.123
+    },
+    {
+      "name": "极速",
+      "latency": 0.15
+    },
+    {
+      "name": "最大",
+      "latency": 0.173
+    },
+    {
+      "name": "360",
+      "latency": 0.182
+    },
+    {
+      "name": "金鹰点播",
+      "latency": 0.201
     }
   ]
 }
